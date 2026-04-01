@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inia: A Lenda do Boitatá - Madeira Hacker Club</title>
+
+    <link rel="icon" type="image/png" href="../../assets/favicon-16x16.png">
+    <link rel="stylesheet" href="../../static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="main-nav">
+            <div class="nav-links">
+                <a href="../../index.html">Home</a>
+                <a href="../about.html">Sobre</a>
+                <a href="../projetos.html">Projetos</a>
+                <a href="../donation.html">Apoio</a>
+            </div>
+            <div class="nav-social">
+                <a href="https://github.com/MadeiraHackerSpace" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://chat.whatsapp.com/4y7xoORc5NWHxGc3082SBB" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </nav>
+        <img src="../../assets/projetos/mhc/mhc_fundo_branco.png" class="logo" alt="Madeira Hacker Club">
+        <h1>Inia: A Lenda do Boitatá</h1>
+        <p>// Game Design Document & Tech Preview</p>
+    </header>
+
+    <main class="project-container">
+    <div class="info-box highlight-box" style="text-align: center;">
+        <a href="../../assets/projetos/inia/inia.gif" target="_blank" class="main-preview-link" style="max-width: 30%; margin: 0 auto 20px auto;">
+            <img src="../../assets/projetos/inia/inia.gif" alt="Inia Gameplay Preview">
+        </a>
+        <p>
+            <i class="fas fa-expand-alt"></i> <small>Clique na imagem para ampliar</small><br><br>
+            <strong>Inia</strong> é um jogo de aventura side-scrolling com mapa isométrico ambientado na Amazônia.
+        </p>
+    </div>
+
+        <div class="terminal-box">
+            <p class="typewriter delay1">$ run inia --objective</p>
+            <p class="typewriter-wrap delay2">> Encontrar o pai desaparecido, proteger aldeias contra garimpeiros e salvar animais.</p>
+            <br>
+            <p class="typewriter delay3">$ ls assets/personagens</p>
+            <p class="typewriter delay4">> Inia (Player), Capivara (Montaria), Fogo-fátuo (Guia).</p>
+        </div>
+
+        <div class="info-box">
+            <h2 class="section-title"><i class="fas fa-keyboard"></i> Controles do Sistema</h2>
+            <ul style="list-style: none; padding: 0;">
+                <li><i class="fas fa-caret-right" style="color: #00ff99;"></i> <strong>WASD:</strong> Movimentação em 8 direções.</li>
+                <li><i class="fas fa-caret-right" style="color: #00ff99;"></i> <strong>Espaço / Shift:</strong> Pulo e Dash/Esquiva.</li>
+                <li><i class="fas fa-caret-right" style="color: #00ff99;"></i> <strong>Mouse:</strong> Mira e disparo com Estilingue/Baladeira.</li>
+                <li><i class="fas fa-caret-right" style="color: #00ff99;"></i> <strong>Clique Esquerdo:</strong> Interagir com NPCs e objetos.</li>
+            </ul>
+        </div>
+
+        <div class="info-box">
+            <h2 class="section-title"><i class="fas fa-images"></i> Visual Assets</h2>
+            
+            <p style="margin-bottom: 20px; opacity: 0.8;">// Protagonistas e Aliados</p>
+            <div class="asset-grid">
+                
+                <a href="../../assets/projetos/inia/inia-sprit.png" target="_blank" class="asset-link">
+                    <div class="asset-card">
+                        <img src="../../assets/projetos/inia/inia-sprit.png" alt="Inia Sprite">
+                        <span>Inia (Heroína)</span>
+                    </div>
+                </a>
+
+                <a href="../../assets/projetos/inia/capibara-mascote.png" target="_blank" class="asset-link">
+                    <div class="asset-card">
+                        <img src="../../assets/projetos/inia/capibara-mascote.png" alt="Capivara">
+                        <span>Capivara (Montaria)</span>
+                    </div>
+                </a>
+
+                <a href="../../assets/projetos/inia/mascote-boitata.png" target="_blank" class="asset-link">
+                    <div class="asset-card">
+                        <img src="../../assets/projetos/inia/mascote-boitata.png" alt="Mascote Extra">
+                        <span>Fogo-Fátuo (Guia)</span>
+                    </div>
+                </a>
+
+            </div>
+
+            <p style="margin: 60px 0 20px 0; opacity: 0.8;">// Antagonistas e Bosses</p>
+            <div class="asset-grid">
+
+                <a href="../../assets/projetos/inia/boitata-arte.png" target="_blank" class="asset-link">
+                    <div class="asset-card">
+                        <img src="../../assets/projetos/inia/boitata-arte.png" alt="Boitatá">
+                        <span>Boitatá (Boss)</span>
+                    </div>
+                </a>
+
+                <a href="../../assets/projetos/inia/inimigos-boitata.png" target="_blank" class="asset-link">
+                    <div class="asset-card">
+                        <img src="../../assets/projetos/inia/inimigos-boitata.png" alt="Inimigos Tier 1">
+                        <span>Garimpeiros & Ameaças</span>
+                    </div>
+                </a>
+
+                <a href="../../assets/projetos/inia/inimigos-final.png" target="_blank" class="asset-link">
+                    <div class="asset-card">
+                        <img src="../../assets/projetos/inia/inimigos-final.png" alt="Inimigos Finais">
+                        <span>Elite Antagonista</span>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+
+        <div class="info-box highlight-box">
+            <h2 class="section-title"><i class="fas fa-terminal"></i> Engenharia e Visão</h2>
+            <p>
+                Projeto idealizado para demonstrar a capacidade produtiva do <strong>Madeira Hacker Club</strong>. Focado em transformar o folclore amazônico em um produto digital de impacto.
+            </p>
+            <div style="margin-top: 20px; text-align: center;">
+                <a href="../../assets/projetos/mhc/mhc.png" target="_blank" class="asset-link" style="display: inline-block;">
+                    <img src="../../assets/projetos/mhc/mhc.png" alt="MHC Logo" style="max-width: 150px; filter: grayscale(1) brightness(2);">
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>
+            <a href="https://github.com/MadeiraHackerSpace" target="_blank" style="color:#00ff99; text-decoration: none;">
+                <i class="fab fa-github"></i> Ver Código no GitHub
+            </a>
+        </p>
+        <p>&copy; Madeira Hacker Club — Porto Velho/RO.</p>
+    </footer>
+
+</body>
+</html>
