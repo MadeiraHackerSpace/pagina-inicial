@@ -1,53 +1,66 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre - Madeira Hacker Club</title>
-
-    <link rel="icon" type="image/x-icon" href="../assets/favicon-16x16.png">
-    <link rel="stylesheet" href="../static/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre — Madeira Hacker Club</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/projetos/mhc/mhc-symbol.svg">
+  <link rel="stylesheet" href="../static/style.css">
 </head>
-
 <body>
-    <header>
-        <nav class="main-nav">
-            <div class="nav-links">
-                <a href="../index.html">Home</a>
-                <a href="about.html">Sobre</a>
-                <a href="projetos.html">Projetos</a>
-                <a href="donation.html">Apoio</a>
-            </div>
-            <div class="nav-social">
-                <a href="https://github.com/MadeiraHackerSpace" target="_blank" title="GitHub"><i
-                        class="fab fa-github"></i></a>
-                <a href="https://chat.whatsapp.com/4y7xoORc5NWHxGc3082SBB" target="_blank" title="WhatsApp"><i
-                        class="fab fa-whatsapp"></i></a>
-            </div>
-        </nav>
-        <h1>Sobre o MHC</h1>
-    </header>
-
-    <div class="info-box">
-        <h2>Nossa Missão</h2>
-        <p>
-            O Madeira Hacker Club é um espaço para exploradores, criadores e curiosos.
-            Nascido em Porto Velho, somos um porto seguro para quem quer hackear o status quo.
-        </p>
-
-        <h2>Quando ir?</h2>
-        <p>
-            Quem se associa ao MHC tem acesso 24h e pode ir quando quiser; quem não for associado, precisa ir quando
-            alguma pessoa associada estiver por lá. O jeito mais fácil de saber quando vai ter gente lá para conhecer o
-            espaço é participar de algum evento, ou perguntar em um dos grupos online.
-        </p>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="../index.html">
+        <svg viewBox="24 20 922 574" fill="#7cff00" aria-hidden="true">
+          <path d="M29 347 367 24l26 45q6 7 12 4 44-20 88-7 45 15 87 42l242 5 34-29q8-7 19-6h16q16 0 28 18 16 24 20 39 3 8-3 18l-44 62-4-37-25 3-25 30-6-26-16 3-45 32-6-29-27 5-26 25-7-24-18 5-41 26-4-20-20 3-34 18-25 6-3-8-66 8v-12q173-48 414-75 10-2 5-15-8-24-18-32-6-3-25 0l-40 38-269 2q-11-1-28-11-38-17-67-13-35 8-68 13L207 285l176-8-132 143q61-17 123-48L70 584l166-253z"/>
+          <path d="M347 403q76-62 130-104 75-13 139 0l21-19 9 23 28 5 24-21 5 27 22 4 24-23 4 28 16 4 35-35-1 34 3 2-32 45q-166-66-300-22-73 23-127 52z"/>
+          <path d="M446 132q22-9 46-6 2 18 21 12l11-4 4 5q-24 31-52 18-20-8-30-25z"/>
+          <circle cx="881" cy="119" r="5"/>
+        </svg>
+        <span class="brand-text"><span>MHC</span> Hackerspace</span>
+      </a>
+      <nav class="nav-links" style="display:flex;">
+        <a href="../index.html">Home</a>
+        <a href="eventos.html">Eventos</a>
+        <a href="about.html" class="active">Sobre</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="donation.html">Apoio</a>
+      </nav>
+      <div class="nav-social">
+        <a class="icon-btn" href="https://github.com/MadeiraHackerSpace" target="_blank" rel="noopener" title="GitHub">GH</a>
+        <a class="icon-btn" href="https://chat.whatsapp.com/4y7xoORc5NWHxGc3082SBB" target="_blank" rel="noopener" title="WhatsApp">WA</a>
+      </div>
     </div>
+  </header>
 
-    <footer>
-        <p>&copy; Madeira Hacker Club — Hack the Planet, baby.</p>
-    </footer>
+  <main class="wrap">
+    <section class="hero">
+      <div class="kicker">Identidade &amp; Comunidade</div>
+      <h1>Sobre o <span class="lime">MHC</span></h1>
+      <p class="hero-sub">// Nascido em Porto Velho/RO para quem gosta de desmontar, entender e construir.</p>
+    </section>
+
+    <section class="section">
+      <div class="grid-2">
+        <div class="info-box">
+          <h2>Nossa Missão</h2>
+          <p>O Madeira Hacker Club é um espaço para exploradores, criadores e curiosos. Nascido em Porto Velho, somos um porto seguro para quem quer hackear o status quo.</p>
+        </div>
+        <div class="info-box">
+          <h2>Quando nos encontramos?</h2>
+          <p>Realizamos encontros presenciais agendados aos domingos à tarde em Porto Velho/RO (além de aberturas esporádicas) e mantemos um fórum Discourse aberto para toda a comunidade. Membros associados têm acesso exclusivo à nossa infraestrutura própria de laboratórios efêmeros.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© Madeira Hacker Club — Hack the Planet, baby.</span>
+      <div class="footer-links">
+        <a href="https://github.com/MadeiraHackerSpace/pagina-inicial" target="_blank" rel="noopener">Código-fonte</a>
+      </div>
+    </div>
+  </footer>
 </body>
-
 </html>

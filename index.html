@@ -1,111 +1,930 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Madeira Hacker Club</title>
-
-    <link rel="icon" type="image/x-icon" href="assets/favicon-16x16.png">
-    <link rel="stylesheet" href="static/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Madeira Hacker Club — Hackerspace em Porto Velho/RO</title>
+  <meta name="description" content="Laboratório comunitário de bits, bytes, café e gambiarra criativa em Porto Velho/RO. Software livre, segurança, eletrônica e encontros abertos.">
+  <link rel="icon" type="image/svg+xml" href="assets/projetos/mhc/mhc-symbol.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
 </head>
-
 <body>
+  <!-- Floating Capsule Navbar -->
+  <div class="nav-float-wrap">
+    <header class="nav-capsule">
+      <a class="brand" href="#topo">
+        <svg viewBox="24 20 922 574" fill="#7cff00" aria-hidden="true">
+          <path d="M29 347 367 24l26 45q6 7 12 4 44-20 88-7 45 15 87 42l242 5 34-29q8-7 19-6h16q16 0 28 18 16 24 20 39 3 8-3 18l-44 62-4-37-25 3-25 30-6-26-16 3-45 32-6-29-27 5-26 25-7-24-18 5-41 26-4-20-20 3-34 18-25 6-3-8-66 8v-12q173-48 414-75 10-2 5-15-8-24-18-32-6-3-25 0l-40 38-269 2q-11-1-28-11-38-17-67-13-35 8-68 13L207 285l176-8-132 143q61-17 123-48L70 584l166-253z"/>
+          <path d="M347 403q76-62 130-104 75-13 139 0l21-19 9 23 28 5 24-21 5 27 22 4 24-23 4 28 16 4 35-35-1 34 3 2-32 45q-166-66-300-22-73 23-127 52z"/>
+          <path d="M446 132q22-9 46-6 2 18 21 12l11-4 4 5q-24 31-52 18-20-8-30-25z"/>
+          <circle cx="881" cy="119" r="5"/>
+        </svg>
+        <span class="brand-text"><span>MHC</span> Hackerspace</span>
+      </a>
 
-    <header>
-        <nav class="main-nav">
-            <div class="nav-links">
-                <a href="index.html">Home</a>
-                <a href="paginas/about.html">Sobre</a>
-                <a href="paginas/projetos.html">Projetos</a>
-                <a href="paginas/donation.html">Apoio</a>
-            </div>
-            <div class="nav-social">
-                <a href="https://github.com/MadeiraHackerSpace" target="_blank" title="GitHub"><i
-                        class="fab fa-github"></i></a>
-                <a href="https://chat.whatsapp.com/4y7xoORc5NWHxGc3082SBB" target="_blank" title="WhatsApp"><i
-                        class="fab fa-whatsapp"></i></a>
-            </div>
-        </nav>
-        <img src="assets/projetos/mhc/mhc_fundo_branco.png" class="logo" alt="Madeira Hacker Club">
-        <h1>Madeira Hacker Club</h1>
-        <p>// Bem-vindo ao nosso laboratório de bits, bytes, café e gambiarra criativa!</p>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#aovivo">Ao vivo</a>
+        <a href="#clube">O clube</a>
+        <a href="paginas/eventos.html">Eventos</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#apoio">Apoio</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <div class="nav-right">
+        <a class="nav-ghost" href="https://github.com/MadeiraHackerSpace" target="_blank" rel="noopener">GitHub</a>
+        <a class="nav-cta" href="#apoio">Apoiar o MHC</a>
+      </div>
     </header>
+  </div>
 
-
-    <!-- TERMINAL COM ANIMAÇÃO -->
-    <div class="terminal-box">
-        <p class="typewriter delay1">$ whoami</p>
-        <p class="typewriter delay2">> Madeira Hacker Club.</p>
-
-        <p class="typewriter delay3">$ objetivo</p>
-        <p class="typewriter delay4">> criar, aprender, compartilhar conhecimento e experiências.</p>
-
-        <br>
-
-        <p class="typewriter delay5">$ cat sobre_nos</p>
-        <p class="typewriter-wrap delay6">> O Madeira Hacker Club é um hackerspace em Porto Velho/RO onde a galera se
-            junta para colocar ideias em prática. É um espaço aberto e comunitário para desenvolver projetos e aprender
-            coisas novas.</p>
-
-        <br>
-
-        <p class="typewriter delay7">$ check --eventos</p>
-        <p class="typewriter-wrap delay8">> Não é necessário se associar para participar ou conduzir um evento! Com
-            poucas exceções, todos nossos eventos são gratuitos.</p>
-    </div>
-
-    <!-- APOIO / STRIPE / PIX -->
-    <div class="support-box">
-        <h2>Apoie o Madeira Hacker Club</h2>
-        <p>Ajude a manter o espaço vivo e funcionando. Escolha um plano ou faça uma doação avulsa:</p>
-
-        <div class="btns">
-            <a href="https://buy.stripe.com/bJeeVd0GraaA2ip8Hw1Nu03" target="_blank">
-                Plano Estudante
+  <main id="topo">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <a class="space-pill is-closed" id="space-status" href="https://github.com/MadeiraHackerSpace/status-bot" target="_blank" rel="noopener" title="Status ao vivo via MadeiraHackerSpace/status-bot (aberturas esporádicas e domingos à tarde)">
+              <svg class="space-icon" id="space-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="11" width="16" height="10" rx="2"/>
+                <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+              </svg>
+              <span id="space-status-text">Status-Bot · Em standby — domingos à tarde</span>
             </a>
-
-            <a href="https://buy.stripe.com/eVq14ngFp5UkcX31f41Nu02" target="_blank">
-                Membro Associado
-            </a>
-        </div>
-
-        <div class="pix-donation">
-            <p>// Doação por PIX (CNPJ):</p>
-            <div class="pix-key-box">
-                <span id="pix-key">48.801.114/0001-67</span>
-                <button onclick="copyPix()" class="copy-btn"><i class="far fa-copy"></i> Copiar</button>
+            <h1 class="hero-title">
+              Bits, café e<br>
+              <em>gambiarra.</em>
+            </h1>
+            <p class="hero-copy">
+              O Madeira Hacker Club é o hackerspace comunitário de Porto Velho/RO. Um laboratório aberto para desmontar tecnologia, compartilhar conhecimento e colocar projetos reais em produção.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-lime" href="paginas/eventos.html">Agenda &amp; propor oficina →</a>
+              <a class="btn" href="https://chat.whatsapp.com/4y7xoORc5NWHxGc3082SBB" target="_blank" rel="noopener">Entrar na comunidade</a>
             </div>
-            <p class="pix-detail">Qualquer valor ajuda a pagar o café e a internet!</p>
+            <div class="hero-footnote">Encontros aos domingos à tarde, aberturas esporádicas e calendário livre para workshops e oficinas.</div>
+          </div>
+
+          <div class="hero-stage">
+            <canvas id="hero-dither" class="dither-canvas" width="580" height="390" aria-label="Símbolo oficial jacaré e raio do Madeira Hacker Club em dithering bitmap"></canvas>
+            <div class="live-prompt" aria-live="polite">
+              <span class="chev">&gt;</span>
+              <span id="hero-prompt-text">whoami # madeira hacker club · porto velho/ro</span>
+              <span class="cursor" aria-hidden="true"></span>
+            </div>
+          </div>
         </div>
+
+        <div class="marquee-band">
+          <div class="marquee-label">O que a galera constrói e estuda por aqui</div>
+          <div class="marquee-viewport">
+            <div class="marquee-track" aria-hidden="true">
+              <span class="marquee-item"><i></i>Linux &amp; Incus</span>
+              <span class="marquee-item"><i></i>Segurança Ofensiva</span>
+              <span class="marquee-item"><i></i>CTF &amp; Labs Efêmeros</span>
+              <span class="marquee-item"><i></i>Eletrônica &amp; Solda</span>
+              <span class="marquee-item"><i></i>Software Livre</span>
+              <span class="marquee-item"><i></i>Redes &amp; RouterOS</span>
+              <span class="marquee-item"><i></i>Gamedev Amazônico</span>
+              <span class="marquee-item"><i></i>LLMs Locais</span>
+              <span class="marquee-item"><i></i>Linux &amp; Incus</span>
+              <span class="marquee-item"><i></i>Segurança Ofensiva</span>
+              <span class="marquee-item"><i></i>CTF &amp; Labs Efêmeros</span>
+              <span class="marquee-item"><i></i>Eletrônica &amp; Solda</span>
+              <span class="marquee-item"><i></i>Software Livre</span>
+              <span class="marquee-item"><i></i>Redes &amp; RouterOS</span>
+              <span class="marquee-item"><i></i>Gamedev Amazônico</span>
+              <span class="marquee-item"><i></i>LLMs Locais</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: O clube, ao vivo -->
+    <section class="section" id="aovivo">
+      <div class="wrap">
+        <div class="sec-center">
+          <h2 class="sec-title">O clube, ao vivo.</h2>
+          <p class="sec-sub">Três frentes reais do MHC. Escolha um cenário ou role para acompanhar como a comunidade opera no terminal e na bancada.</p>
+        </div>
+
+        <div class="live-grid">
+          <div class="act-list" role="tablist" aria-label="Cenários do clube">
+            <button type="button" class="act-btn active" role="tab" aria-selected="true" data-act="0">
+              <span class="act-title"><span>Labs &amp; Infraestrutura</span><span class="act-num">01</span></span>
+              <p class="act-prompt">$ mhc-ctl lab create --template debian-13 --ttl 4</p>
+              <p class="act-desc">Laboratórios efêmeros sobre Debian + Incus com isolamento por nftables, borda física RB2011, login sem senha via Pocket ID e destruição automática por TTL.</p>
+            </button>
+
+            <button type="button" class="act-btn" role="tab" aria-selected="false" data-act="1">
+              <span class="act-title"><span>Encontros &amp; Talks</span><span class="act-num">02</span></span>
+              <p class="act-prompt">$ check --eventos --porto-velho</p>
+              <p class="act-desc">Não é preciso se associar para participar nem para conduzir uma oficina. De conversas sobre LLMs a domingos hackers de código, café e hardware.</p>
+            </button>
+
+            <button type="button" class="act-btn" role="tab" aria-selected="false" data-act="2">
+              <span class="act-title"><span>Projetos na Bancada</span><span class="act-num">03</span></span>
+              <p class="act-prompt">$ ls ~/mhc/projetos</p>
+              <p class="act-desc">De jogos inspirados no folclore amazônico como Inia: A Lenda do Boitatá até automação de encontros, redes comunitárias e ferramentas open-source.</p>
+            </button>
+          </div>
+
+          <div class="term-window" aria-live="polite">
+            <div class="term-chrome">
+              <span id="term-path">mhc@pvh · ~/infra</span>
+              <span class="term-counter" id="term-counter">1/3</span>
+            </div>
+            <div class="term-body" id="term-body"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: O que rola lá dentro (Editorial Hairline + Tree) -->
+    <section class="section" id="clube">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title">O que rola lá dentro.</h2>
+          <p class="sec-sub">Sem burocracia corporativa e sem painel genérico. Tudo o que construímos é documentado em aberto no GitHub para qualquer pessoa estudar, replicar ou melhorar.</p>
+        </div>
+
+        <div class="editorial-split">
+          <div>
+            <h3 class="editorial-h3">A força do jacaré.<br>A velocidade do raio.</h3>
+            <p class="muted" style="max-width:440px;margin:0;">
+              Primeiro entender o terreno. Depois conectar ideias e agir com precisão. O MHC é um porto seguro em Porto Velho para quem quer aprender de verdade — desmontando sistemas até o último byte.
+            </p>
+            <div class="metrics-stack">
+              <div class="metric-row">
+                <span class="metric-val">DOM</span>
+                <span class="metric-lbl">encontros presenciais agendados aos domingos à tarde</span>
+              </div>
+              <div class="metric-row">
+                <span class="metric-val">100%</span>
+                <span class="metric-lbl">mantido pela comunidade, com encontros abertos e gratuitos</span>
+              </div>
+              <div class="metric-row">
+                <span class="metric-val">OSS</span>
+                <span class="metric-lbl">Discourse aberto à comunidade, infra de labs para associados e projetos no GitHub</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tree-panel">
+            <ul class="tree-list" aria-label="Estrutura pública do ecossistema MHC">
+              <li class="tree-dir"><span class="ico">▸</span> mhc/</li>
+              <li>
+                <div class="tree-dir" style="padding-left:14px;"><span class="ico">▸</span> infra/</div>
+                <button type="button" class="tree-file active" data-file="infra">
+                  <span>orchestrator/mhc-ctl</span><span class="file-tag">go · incus</span>
+                </button>
+                <button type="button" class="tree-file" data-file="rb2011">
+                  <span>network/rb2011-hardened.rsc</span><span class="file-tag">routeros 7</span>
+                </button>
+              </li>
+              <li>
+                <div class="tree-dir" style="padding-left:14px;"><span class="ico">▸</span> projetos/</div>
+                <button type="button" class="tree-file" data-file="inia">
+                  <span>inia-a-lenda-do-boitata.md</span><span class="file-tag">gamedev</span>
+                </button>
+                <button type="button" class="tree-file" data-file="status">
+                  <span>status-bot/</span><span class="file-tag">espaço</span>
+                </button>
+              </li>
+              <li>
+                <div class="tree-dir" style="padding-left:14px;"><span class="ico">▸</span> comunidade/</div>
+                <button type="button" class="tree-file" data-file="eventos">
+                  <span>eventos/pautas-abertas.md</span><span class="file-tag">gratuito</span>
+                </button>
+                <button type="button" class="tree-file" data-file="estatuto">
+                  <span>estatuto/governanca.md</span><span class="file-tag">público</span>
+                </button>
+              </li>
+            </ul>
+
+            <div class="tree-preview" id="tree-preview">
+              <strong>MadeiraHackerSpace/infra — orchestrator/mhc-ctl</strong>
+              Proxy seguro em Go que isola o socket do Incus, valida identidade via Headscale/Pocket ID, aplica cota de 2 labs por membro e destrói instâncias expiradas.
+              <a href="https://github.com/MadeiraHackerSpace/infra" target="_blank" rel="noopener">Abrir repositório ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hairline-3">
+          <div class="hairline-col">
+            <h4>Zero pré-requisito</h4>
+            <p>Se você sabe algo, ensine. Se não sabe, pergunte. Iniciantes e veteranos dividem a mesma bancada.</p>
+          </div>
+          <div class="hairline-col">
+            <h4>Infraestrutura real</h4>
+            <p>Não ficamos só na teoria: Debian, Incus, nftables, Headscale, Pocket ID e RouterOS documentados em ADRs.</p>
+          </div>
+          <div class="hairline-col">
+            <h4>Cultura hackerspace</h4>
+            <p>Inspirados na tradição aberta do LHC e de hackerspaces pelo mundo, com identidade própria na Amazônia.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Como participar -->
+    <section class="section" id="participar">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title">Cola lá ou sobe um PR.</h2>
+          <p class="sec-sub">Três passos simples para começar a participar hoje mesmo — presencialmente em Porto Velho ou pelo GitHub.</p>
+        </div>
+
+        <div class="steps-row">
+          <div class="step-item">
+            <div class="step-num">01</div>
+            <h3>Entre na comunidade</h3>
+            <p>No WhatsApp divulgamos o local e a pauta dos encontros de domingo e tiramos dúvidas rápidas.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num">02</div>
+            <h3>Apareça num domingo à tarde</h3>
+            <p>Nossos encontros presenciais acontecem por agendamento aos domingos à tarde. Traga seu notebook ou curiosidade.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-num">03</div>
+            <h3>Construa junto</h3>
+            <p>Proponha uma pauta em <span class="mono">eventos</span>, participe do Discourse aberto ou associe-se para usar a infra de labs do MHC.</p>
+          </div>
+        </div>
+
+        <div class="cmd-tabs-box">
+          <div class="cmd-tabs-bar">
+            <div class="cmd-tabs" role="tablist" aria-label="Comandos rápidos">
+              <button type="button" class="cmd-tab active" role="tab" aria-selected="true" data-cmd="git">GitHub / CLI</button>
+              <button type="button" class="cmd-tab" role="tab" aria-selected="false" data-cmd="eventos">Eventos</button>
+              <button type="button" class="cmd-tab" role="tab" aria-selected="false" data-cmd="site">Kit &amp; JSON</button>
+            </div>
+            <button type="button" class="copy-pill" id="cmd-copy-btn">Copiar</button>
+          </div>
+          <pre class="cmd-code" id="cmd-code"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Projetos & Agenda -->
+    <section class="section" id="projetos">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title">Feito na bancada.</h2>
+          <p class="sec-sub">Projetos em andamento e a agenda viva da comunidade. Clique na prévia para inspecionar em detalhe.</p>
+        </div>
+
+        <div class="showcase-grid">
+          <article class="media-card">
+            <div class="media-stage">
+              <img id="inia-thumb" src="assets/projetos/inia/inia.gif" alt="Preview do jogo Inia: A Lenda do Boitatá">
+              <button type="button" class="zoom-btn" id="btn-zoom-inia">Ampliar ↗</button>
+            </div>
+            <div class="media-foot">
+              <div class="media-foot-top">
+                <h3>Inia — A Lenda do Boitatá</h3>
+                <span class="tag-pix">GAMEDEV</span>
+              </div>
+              <p>Aventura amazônica em side-scrolling com mapa isométrico, personagens inspirados no folclore brasileiro, Game Design Document e sprites produzidos pela comunidade.</p>
+              <div class="media-links">
+                <a href="paginas/projetos/inia.html">Abrir GDD completo →</a>
+                <a href="paginas/projetos.html" style="color:#5ca9ff;">Todos os projetos →</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="agenda-stack" aria-label="Agenda e projetos ativos">
+            <div class="agenda-row">
+              <div class="agenda-top">
+                <h3>Domingo Hacker / Encontros MHC</h3>
+                <span class="tag-pix">CONFIRMADO</span>
+              </div>
+              <p>Pauta comunitária aberta no GitHub — confirme presença ou sugira tema.</p>
+              <a href="https://github.com/MadeiraHackerSpace/eventos/issues/5" target="_blank" rel="noopener">Ver issue #5 ↗</a>
+            </div>
+            <div class="agenda-row">
+              <div class="agenda-top">
+                <h3>Talk: LLMs hoje</h3>
+                <span class="tag-blue">realizado</span>
+              </div>
+              <p>Conversa aberta sobre cenário atual, possibilidades práticas e demos ao vivo.</p>
+              <a href="https://github.com/MadeiraHackerSpace/eventos/issues" target="_blank" rel="noopener">Histórico de eventos ↗</a>
+            </div>
+            <div class="agenda-row">
+              <div class="agenda-top">
+                <h3>MHC Infra — Debian + Incus + Pocket ID</h3>
+                <span class="tag-blue">infra / ops</span>
+              </div>
+              <p>Orquestrador em Go, playbooks Ansible, template RB2011 RouterOS 7 e ADRs.</p>
+              <a href="https://github.com/MadeiraHackerSpace/infra" target="_blank" rel="noopener">github.com/MadeiraHackerSpace/infra ↗</a>
+            </div>
+            <div class="agenda-row">
+              <div class="agenda-top">
+                <h3>Agenda livre para workshops e oficinas</h3>
+                <span class="tag-pix">DOMINGOS · 14H</span>
+              </div>
+              <p>O calendário está aberto para quem quiser marcar um workshop, oficina, talk ou grupo de estudos — além das aberturas esporádicas anunciadas pelo status-bot.</p>
+              <a href="paginas/eventos.html">Abrir agenda &amp; propor atividade →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Apoio -->
+    <section class="section" id="apoio">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title">Mantido pela comunidade.</h2>
+          <p class="sec-sub">O MHC não depende de edital nem de patrocinador único. Cada associado e cada PIX mantém nossos servidores, o Discourse, a infra de labs e os encontros de domingo.</p>
+        </div>
+
+        <div class="support-frame">
+          <div class="support-left">
+            <div>
+              <h3 style="margin:0 0 8px;font-size:20px;letter-spacing:-0.02em;">Para onde vai seu apoio</h3>
+              <ul class="support-perks">
+                <li>Infraestrutura própria de laboratórios efêmeros (Debian + Incus + Headscale) exclusiva para membros associados</li>
+                <li>Fórum Discourse aberto à comunidade e serviços digitais mantidos pelo clube</li>
+                <li>Realização dos encontros abertos aos domingos à tarde em Porto Velho</li>
+                <li>Transparência comunitária e governança aberta no repositório <span class="mono">estatuto</span></li>
+              </ul>
+            </div>
+
+            <div class="pix-strip">
+              <div class="pix-strip-label">// Doação avulsa via PIX (valor livre)</div>
+              <div class="pix-strip-row">
+                <img class="pix-qr-thumb" id="pix-qr-thumb" src="assets/projetos/mhc/pix-qr.png" alt="QR Code PIX oficial para doação ao Madeira Hacker Club" width="118" height="118">
+                <div class="pix-qr-meta">
+                  <p>Aponte a câmera do app do seu banco para doar qualquer valor — sem vencimento e sem expor dados sensíveis na página.</p>
+                  <button type="button" class="copy-pill" id="btn-zoom-pix" style="width:fit-content;">Ampliar QR Code ↗</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="support-right">
+            <div class="tier-row">
+              <div class="tier-top">
+                <span class="tier-name">Plano Estudante</span>
+                <span class="tier-badge">MENSAL</span>
+              </div>
+              <p class="tier-desc">Apoio acessível para estudantes que querem fortalecer o hackerspace e participar da rotina do clube.</p>
+              <a class="btn" href="https://buy.stripe.com/bJeeVd0GraaA2ip8Hw1Nu03" target="_blank" rel="noopener">Assinar via Stripe ↗</a>
+            </div>
+
+            <div class="tier-row">
+              <div class="tier-top">
+                <span class="tier-name">Membro Associado</span>
+                <span class="tier-badge">INFRA EXCLUSIVA</span>
+              </div>
+              <p class="tier-desc">Sustenta o clube e o Discourse aberto, garante acesso exclusivo à infraestrutura de laboratórios do MHC e direito a voto nas decisões.</p>
+              <a class="btn btn-lime" href="https://buy.stripe.com/eVq14ngFp5UkcX31f41Nu02" target="_blank" rel="noopener">Virar Membro Associado ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: FAQ -->
+    <section class="section" id="duvidas">
+      <div class="wrap">
+        <div class="faq-grid">
+          <div class="faq-sticky">
+            <h2 class="sec-title">Perguntas diretas.</h2>
+            <p class="sec-sub">Sem enrolação. Se ainda ficar dúvida, chama no grupo do WhatsApp.</p>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item open">
+              <button type="button" class="faq-q" aria-expanded="true">
+                <span>Preciso ser associado para ir a um evento?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <p class="faq-a">Não. Com poucas exceções, todos os eventos e talks do MHC são abertos e gratuitos — e qualquer pessoa também pode propor e conduzir uma atividade.</p>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>O MHC tem espaço físico fixo? Como funcionam os encontros?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <p class="faq-a">Atualmente não mantemos sede física fixa — nossos encontros presenciais acontecem por agendamento aos domingos à tarde em Porto Velho. O local e a pauta de cada domingo são confirmados no WhatsApp e no repositório <span class="mono">eventos</span>.</p>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>O que membros associados têm acesso hoje?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <p class="faq-a">O nosso fórum <strong>Discourse</strong> e os encontros são <strong>abertos a toda a comunidade</strong>. Já o acesso à <strong>infraestrutura de laboratórios efêmeros</strong> do MHC (Debian + Incus + Headscale + Pocket ID) e o direito a voto nas decisões são benefícios exclusivos de membros associados.</p>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>Sou iniciante em programação ou segurança. Posso participar?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <p class="faq-a">Com certeza. Nossa regra prática é simples: se você sabe algo, ensine; se não sabe, pergunte. Curiosidade vale muito mais do que currículo.</p>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                <span>Onde ficam o código e o kit visual oficial do MHC?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <p class="faq-a">Tudo fica aberto na organização <span class="mono">github.com/MadeiraHackerSpace</span>. O kit oficial (SVG vetorial jacaré+raio, paleta e guia) também pode ser baixado direto no rodapé desta página.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Bleed Inverted Electric Lime Band -->
+    <section class="invert-band">
+      <div class="wrap">
+        <div class="invert-grid">
+          <div>
+            <h2 class="invert-title">Cola no MHC hoje.</h2>
+            <p class="invert-sub">Traga uma ideia, um projeto travado ou só vontade de aprender. O café já está passando em Porto Velho.</p>
+            <div class="invert-ctas">
+              <a class="btn btn-black" href="https://chat.whatsapp.com/4y7xoORc5NWHxGc3082SBB" target="_blank" rel="noopener">Entrar no WhatsApp</a>
+              <a class="btn btn-invert-outline" href="assets/projetos/mhc/hackerspace-mhc-kit.zip" download>Baixar kit da marca (.zip)</a>
+            </div>
+          </div>
+          <canvas id="invert-dither" class="dither-canvas" width="580" height="360" aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:12px;">
+            <svg viewBox="24 20 922 574" fill="#7cff00" aria-hidden="true">
+              <path d="M29 347 367 24l26 45q6 7 12 4 44-20 88-7 45 15 87 42l242 5 34-29q8-7 19-6h16q16 0 28 18 16 24 20 39 3 8-3 18l-44 62-4-37-25 3-25 30-6-26-16 3-45 32-6-29-27 5-26 25-7-24-18 5-41 26-4-20-20 3-34 18-25 6-3-8-66 8v-12q173-48 414-75 10-2 5-15-8-24-18-32-6-3-25 0l-40 38-269 2q-11-1-28-11-38-17-67-13-35 8-68 13L207 285l176-8-132 143q61-17 123-48L70 584l166-253z"/>
+              <path d="M347 403q76-62 130-104 75-13 139 0l21-19 9 23 28 5 24-21 5 27 22 4 24-23 4 28 16 4 35-35-1 34 3 2-32 45q-166-66-300-22-73 23-127 52z"/>
+              <path d="M446 132q22-9 46-6 2 18 21 12l11-4 4 5q-24 31-52 18-20-8-30-25z"/>
+              <circle cx="881" cy="119" r="5"/>
+            </svg>
+            <span class="brand-text"><span>MHC</span> Hackerspace</span>
+          </div>
+          <p class="muted" style="max-width:300px;margin:0;font-size:12.5px;">Madeira Hacker Club · Porto Velho/RO. Laboratório comunitário de tecnologia, software livre e cultura hacker.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Páginas</h4>
+          <a href="paginas/eventos.html">Calendário de eventos</a>
+          <a href="paginas/about.html">Sobre o MHC</a>
+          <a href="paginas/projetos.html">Projetos</a>
+          <a href="paginas/projetos/inia.html">Inia: Boitatá</a>
+          <a href="paginas/donation.html">Apoio &amp; PIX</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Ecossistema</h4>
+          <a href="https://github.com/MadeiraHackerSpace/infra" target="_blank" rel="noopener">MHC Infra</a>
+          <a href="https://github.com/MadeiraHackerSpace/eventos" target="_blank" rel="noopener">Eventos</a>
+          <a href="https://github.com/MadeiraHackerSpace/estatuto" target="_blank" rel="noopener">Estatuto</a>
+          <a href="content/site.json">site.json</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Comunidade</h4>
+          <a href="https://chat.whatsapp.com/4y7xoORc5NWHxGc3082SBB" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://github.com/MadeiraHackerSpace" target="_blank" rel="noopener">GitHub Org</a>
+          <a href="assets/projetos/mhc/hackerspace-mhc-kit.zip" download>Kit da marca (.zip)</a>
+          <a href="https://github.com/MadeiraHackerSpace/pagina-inicial" target="_blank" rel="noopener">Código-fonte</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© Madeira Hacker Club — Hack the Planet, baby.</span>
+        <span>Porto Velho/RO · Software Livre &amp; Cultura Hacker</span>
+      </div>
     </div>
+  </footer>
 
-    <script>
-        function copyPix() {
-            const pixKey = document.getElementById('pix-key').innerText;
-            navigator.clipboard.writeText(pixKey).then(() => {
-                const btn = document.querySelector('.copy-btn');
-                btn.innerHTML = '<i class="fas fa-check"></i> Copiado!';
-                btn.style.background = '#fff';
-                setTimeout(() => {
-                    btn.innerHTML = '<i class="far fa-copy"></i> Copiar';
-                    btn.style.background = '#00ff99';
-                }, 2000);
-            });
+  <!-- Lightbox Modal for Project Preview & PIX QR -->
+  <dialog class="lightbox" id="lightbox">
+    <div class="lb-head">
+      <span id="lb-caption">assets/projetos/inia/inia.gif — Tech Preview</span>
+      <button type="button" class="lb-close" id="lb-close">ESC / Fechar</button>
+    </div>
+    <img id="lb-img" src="assets/projetos/inia/inia.gif" alt="Preview ampliado">
+  </dialog>
+
+  <script>
+    (() => {
+      /* 1. Ordered Bayer 4x4 Dither Renderer for Official MHC Jacaré + Raio SVG */
+      const BAYER4 = [
+        [0, 8, 2, 10],
+        [12, 4, 14, 6],
+        [3, 11, 1, 9],
+        [15, 7, 13, 5]
+      ];
+      const PATH_TOP = "M29 347 367 24l26 45q6 7 12 4 44-20 88-7 45 15 87 42l242 5 34-29q8-7 19-6h16q16 0 28 18 16 24 20 39 3 8-3 18l-44 62-4-37-25 3-25 30-6-26-16 3-45 32-6-29-27 5-26 25-7-24-18 5-41 26-4-20-20 3-34 18-25 6-3-8-66 8v-12q173-48 414-75 10-2 5-15-8-24-18-32-6-3-25 0l-40 38-269 2q-11-1-28-11-38-17-67-13-35 8-68 13L207 285l176-8-132 143q61-17 123-48L70 584l166-253z";
+      const PATH_JAW = "M347 403q76-62 130-104 75-13 139 0l21-19 9 23 28 5 24-21 5 27 22 4 24-23 4 28 16 4 35-35-1 34 3 2-32 45q-166-66-300-22-73 23-127 52z";
+      const PATH_EYE = "M446 132q22-9 46-6 2 18 21 12l11-4 4 5q-24 31-52 18-20-8-30-25z";
+
+      function buildDitherRenderer(canvas, opts) {
+        const ctx = canvas.getContext("2d");
+        const w = canvas.width;
+        const h = canvas.height;
+        const step = opts.cell || 4;
+        const cols = Math.floor(w / step);
+        const rows = Math.floor(h / step);
+
+        // Rasterize the official SVG into a sculpted luminance buffer once
+        const off = document.createElement("canvas");
+        off.width = cols;
+        off.height = rows;
+        const octx = off.getContext("2d");
+        const padX = cols * 0.05;
+        const padY = rows * 0.07;
+        const scale = Math.min((cols - padX * 2) / 922, (rows - padY * 2) / 574);
+        const tx = (cols - 922 * scale) / 2 - 24 * scale;
+        const ty = (rows - 574 * scale) / 2 - 20 * scale;
+
+        octx.save();
+        octx.translate(tx, ty);
+        octx.scale(scale, scale);
+
+        const pTop = new Path2D(PATH_TOP);
+        const pJaw = new Path2D(PATH_JAW);
+        const pEye = new Path2D(PATH_EYE);
+
+        // Soft ambient halo around emblem silhouette
+        octx.shadowColor = "rgba(255,255,255,0.65)";
+        octx.shadowBlur = 10;
+
+        // Top bolt/head sculpted metallic gradient
+        const gTop = octx.createLinearGradient(30, 30, 920, 560);
+        gTop.addColorStop(0, "#ffffff");
+        gTop.addColorStop(0.35, "#c8c8c8");
+        gTop.addColorStop(0.65, "#f8f8f8");
+        gTop.addColorStop(1, "#7c7c7c");
+        octx.fillStyle = gTop;
+        octx.fill(pTop);
+
+        // Jaw slightly dimmer metallic tone for depth
+        const gJaw = octx.createLinearGradient(340, 290, 810, 440);
+        gJaw.addColorStop(0, "#9e9e9e");
+        gJaw.addColorStop(0.5, "#e0e0e0");
+        gJaw.addColorStop(1, "#707070");
+        octx.fillStyle = gJaw;
+        octx.fill(pJaw);
+
+        // Eye bright highlight
+        octx.fillStyle = "#ffffff";
+        octx.fill(pEye);
+        octx.restore();
+
+        const img = octx.getImageData(0, 0, cols, rows).data;
+
+        function draw(phase) {
+          ctx.clearRect(0, 0, w, h);
+          const fg = opts.fg;
+          const accent = opts.accent;
+          for (let y = 0; y < rows; y++) {
+            const bRow = BAYER4[y & 3];
+            for (let x = 0; x < cols; x++) {
+              const idx = (y * cols + x) * 4;
+              const a = img[idx + 3] / 255;
+              if (a < 0.06) continue;
+              const lum = (img[idx] / 255) * a;
+              // Subtle diagonal pulse sweep across the emblem
+              const wave = Math.sin((x * 0.09 - y * 0.05) - phase) * 0.09;
+              const val = Math.max(0, Math.min(1, lum + wave));
+              const threshold = (bRow[x & 3] + 0.5) / 16;
+              if (val > threshold) {
+                const isHighlight = accent && val > 0.86 && ((x + y) % 3 === 0);
+                ctx.fillStyle = isHighlight ? accent : fg;
+                ctx.fillRect(x * step, y * step, step - 1, step - 1);
+              }
+            }
+          }
         }
-    </script>
 
+        draw(0);
+        return draw;
+      }
 
-    <footer>
-        <p>
-            <a href="https://github.com/MadeiraHackerSpace/pagina-inicial" target="_blank" style="color:#00ff99;">
-                Código-fonte
-            </a>
-        </p>
-        <p>&copy; Madeira Hacker Club — Hack the Planet, baby.</p>
-    </footer>
+      const drawHero = buildDitherRenderer(document.getElementById("hero-dither"), {
+        cell: 4,
+        fg: "#f5f5f5",
+        accent: "#7cff00"
+      });
+      const drawInvert = buildDitherRenderer(document.getElementById("invert-dither"), {
+        cell: 4,
+        fg: "#070707",
+        accent: null
+      });
 
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduceMotion) {
+        let phase = 0;
+        setInterval(() => {
+          phase += 0.22;
+          drawHero(phase);
+          drawInvert(phase * 0.7);
+        }, 120);
+      }
+
+      /* 2. Cycling Hero Prompt */
+      const prompts = [
+        "whoami # madeira hacker club · porto velho/ro",
+        "mhc-ctl lab create --template debian-13 --ttl 4",
+        "check --eventos --gratuitos --abertos",
+        "git clone https://github.com/MadeiraHackerSpace/infra.git"
+      ];
+      let pIdx = 0;
+      const promptEl = document.getElementById("hero-prompt-text");
+      if (!reduceMotion) {
+        setInterval(() => {
+          pIdx = (pIdx + 1) % prompts.length;
+          promptEl.textContent = prompts[pIdx];
+        }, 3600);
+      }
+
+      /* 3. Interactive 3-Act Live Terminal */
+      const acts = [
+        {
+          path: "mhc@pvh · ~/infra",
+          counter: "1/3",
+          q: "preciso de um lab Debian isolado pra testar um desafio de rede",
+          tool: "● mhc-ctl.provision(\"debian-13\", profile=\"mhc-sandbox-restricted\")",
+          cites: [
+            "↳ ADR-001 · Incus sobre Debian unifica LXC + KVM em 16 GiB RAM.",
+            "↳ ADR-003 · Zero exposição do unix.socket; auth via Headscale + Pocket ID.",
+            "↳ ADR-006 · Borda física RB2011 (ether5 dedicada, zero dst-nat)."
+          ],
+          cmd: "mhc-ctl lab create --name net-ctf --template debian-13 --ttl 4",
+          res: "instância lab-mendsec-net-ctf ativa em 10.130.0.14 (expira em 4h)."
+        },
+        {
+          path: "mhc@pvh · ~/eventos",
+          counter: "2/3",
+          q: "posso ir no próximo encontro mesmo sem ser associado?",
+          tool: "● eventos.check(cidade=\"Porto Velho\", aberto=true)",
+          cites: [
+            "↳ eventos#5 · Domingo Hacker / Encontros MHC (pauta confirmada).",
+            "↳ Talk recente · LLMs hoje — conversa aberta, exemplos e demos.",
+            "↳ regra da casa · entrada gratuita; qualquer pessoa pode propor oficina."
+          ],
+          cmd: "gh issue list -R MadeiraHackerSpace/eventos --label confirmado",
+          res: "traga notebook ou curiosidade — a porta abre no grupo do WhatsApp."
+        },
+        {
+          path: "mhc@pvh · ~/projetos",
+          counter: "3/3",
+          q: "o que a galera tá construindo na bancada agora?",
+          tool: "● github.org(\"MadeiraHackerSpace\").active()",
+          cites: [
+            "↳ paginas/projetos/inia.html · Inia: A Lenda do Boitatá (GDD + sprites).",
+            "↳ MadeiraHackerSpace/infra · MHCOPS + MHCLABS + Ansible + Go.",
+            "↳ MadeiraHackerSpace/status-bot · status de abertura do hackerspace."
+          ],
+          cmd: "git clone https://github.com/MadeiraHackerSpace/pagina-inicial.git",
+          res: "escolha uma issue, abra um PR e bora colocar no ar."
+        }
+      ];
+
+      function renderAct(i) {
+        const a = acts[i];
+        document.getElementById("term-path").textContent = a.path;
+        document.getElementById("term-counter").textContent = a.counter;
+        const body = document.getElementById("term-body");
+        body.innerHTML = "";
+
+        const pq = document.createElement("p");
+        pq.className = "term-q";
+        pq.innerHTML = `<span>&gt;</span>`;
+        pq.appendChild(document.createTextNode(a.q));
+
+        const pt = document.createElement("p");
+        pt.className = "term-tool";
+        pt.textContent = a.tool;
+
+        body.append(pq, pt);
+        a.cites.forEach((c) => {
+          const pc = document.createElement("p");
+          pc.className = "term-cite";
+          pc.textContent = c;
+          body.appendChild(pc);
+        });
+
+        const pre = document.createElement("pre");
+        pre.className = "term-cmd";
+        pre.textContent = a.cmd;
+
+        const pr = document.createElement("p");
+        pr.className = "term-res";
+        pr.innerHTML = `<span class="dot">●</span>`;
+        pr.appendChild(document.createTextNode(a.res));
+
+        body.append(pre, pr);
+      }
+
+      document.querySelectorAll(".act-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.dataset.act);
+          document.querySelectorAll(".act-btn").forEach((b) => {
+            const on = b === btn;
+            b.classList.toggle("active", on);
+            b.setAttribute("aria-selected", String(on));
+          });
+          renderAct(idx);
+        });
+      });
+      renderAct(0);
+
+      /* 4. Interactive Directory Tree */
+      const files = {
+        infra: {
+          title: "MadeiraHackerSpace/infra — orchestrator/mhc-ctl",
+          desc: "Proxy seguro em Go que isola o socket do Incus, valida identidade via Headscale/Pocket ID, aplica cota de 2 labs por membro e destrói instâncias expiradas.",
+          url: "https://github.com/MadeiraHackerSpace/infra",
+          label: "Abrir repositório ↗"
+        },
+        rb2011: {
+          title: "MadeiraHackerSpace/infra — network/mikrotik/rb2011-hardened.rsc",
+          desc: "Template RouterOS 7 sanitizado com administração 100% física na ether5, firewall default-drop e zero regras dst-nat na WAN.",
+          url: "https://github.com/MadeiraHackerSpace/infra/issues/37",
+          label: "Ver especificação ↗"
+        },
+        inia: {
+          title: "MadeiraHackerSpace/pagina-inicial — Inia: A Lenda do Boitatá",
+          desc: "Jogo side-scrolling ambientado na Amazônia com mapa isométrico, personagens do folclore e Game Design Document publicado.",
+          url: "paginas/projetos/inia.html",
+          label: "Explorar GDD →"
+        },
+        status: {
+          title: "MadeiraHackerSpace/status-bot",
+          desc: "Bot comunitário para consultar e avisar quando há encontro aberto do MHC aos domingos à tarde.",
+          url: "https://github.com/MadeiraHackerSpace/status-bot",
+          label: "Ver código ↗"
+        },
+        eventos: {
+          title: "MadeiraHackerSpace/eventos",
+          desc: "Repositório aberto de propostas de talks, oficinas e domingos hackers — qualquer pessoa pode abrir uma Issue e conduzir um encontro.",
+          url: "https://github.com/MadeiraHackerSpace/eventos/issues",
+          label: "Ver agenda no GitHub ↗"
+        },
+        estatuto: {
+          title: "MadeiraHackerSpace/estatuto",
+          desc: "Regras de governança, associação e transparência do Madeira Hacker Club em Porto Velho/RO.",
+          url: "https://github.com/MadeiraHackerSpace/estatuto",
+          label: "Ler estatuto ↗"
+        }
+      };
+
+      document.querySelectorAll(".tree-file").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".tree-file").forEach((b) => b.classList.toggle("active", b === btn));
+          const f = files[btn.dataset.file];
+          const box = document.getElementById("tree-preview");
+          box.innerHTML = "";
+          const st = document.createElement("strong");
+          st.textContent = f.title;
+          const txt = document.createTextNode(f.desc);
+          const a = document.createElement("a");
+          a.href = f.url;
+          if (f.url.startsWith("http")) { a.target = "_blank"; a.rel = "noopener"; }
+          a.textContent = f.label;
+          box.append(st, txt, document.createElement("br"), a);
+        });
+      });
+
+      /* 5. Onboarding Command Tabs + Copy */
+      const cmds = {
+        git: {
+          raw: "git clone https://github.com/MadeiraHackerSpace/infra.git && cd infra/orchestrator && go test -race ./...",
+          html: `<span class="cmt"># clona a infra aberta do MHC e valida a suíte TDD em Go</span>\n<span class="hi">git clone</span> https://github.com/MadeiraHackerSpace/infra.git\n<span class="hi">cd</span> infra/orchestrator &amp;&amp; <span class="hi">go test</span> -race ./...`
+        },
+        eventos: {
+          raw: "gh issue list -R MadeiraHackerSpace/eventos --label confirmado",
+          html: `<span class="cmt"># lista os próximos encontros confirmados em Porto Velho/RO</span>\n<span class="hi">gh issue list</span> -R MadeiraHackerSpace/eventos --label confirmado`
+        },
+        site: {
+          raw: "https://madeirahacker.club/content/site.json",
+          html: `<span class="cmt"># esquema declarativo de blocos e kit vetorial oficial</span>\n<span class="hi">curl</span> -s https://madeirahacker.club/content/site.json\n<span class="cmt"># download do kit completo: assets/projetos/mhc/hackerspace-mhc-kit.zip</span>`
+        }
+      };
+
+      let activeCmd = "git";
+      const codeEl = document.getElementById("cmd-code");
+      const copyCmdBtn = document.getElementById("cmd-copy-btn");
+
+      function renderCmd(key) {
+        activeCmd = key;
+        codeEl.innerHTML = cmds[key].html;
+        copyCmdBtn.textContent = "Copiar";
+        copyCmdBtn.classList.remove("copied");
+      }
+
+      document.querySelectorAll(".cmd-tab").forEach((t) => {
+        t.addEventListener("click", () => {
+          document.querySelectorAll(".cmd-tab").forEach((x) => {
+            const on = x === t;
+            x.classList.toggle("active", on);
+            x.setAttribute("aria-selected", String(on));
+          });
+          renderCmd(t.dataset.cmd);
+        });
+      });
+      renderCmd("git");
+
+      function copyWithFeedback(text, btn, idleLabel) {
+        navigator.clipboard.writeText(text).then(() => {
+          btn.textContent = "Copiado ✓";
+          btn.classList.add("copied");
+          setTimeout(() => {
+            btn.textContent = idleLabel;
+            btn.classList.remove("copied");
+          }, 2000);
+        }).catch(() => {});
+      }
+
+      copyCmdBtn.addEventListener("click", () => copyWithFeedback(cmds[activeCmd].raw, copyCmdBtn, "Copiar"));
+
+      /* 6. FAQ Accordion */
+      document.querySelectorAll(".faq-q").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = btn.closest(".faq-item");
+          const open = item.classList.toggle("open");
+          btn.setAttribute("aria-expanded", String(open));
+        });
+      });
+
+      /* 7. Lightbox */
+      const lb = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lb-img");
+      const lbCap = document.getElementById("lb-caption");
+      const openLb = (src, alt, caption) => {
+        lbImg.src = src;
+        lbImg.alt = alt;
+        lbCap.textContent = caption;
+        lb.showModal();
+      };
+      document.getElementById("inia-thumb").addEventListener("click", () =>
+        openLb("assets/projetos/inia/inia.gif", "Preview ampliado de Inia: A Lenda do Boitatá", "assets/projetos/inia/inia.gif — Tech Preview")
+      );
+      document.getElementById("btn-zoom-inia").addEventListener("click", () =>
+        openLb("assets/projetos/inia/inia.gif", "Preview ampliado de Inia: A Lenda do Boitatá", "assets/projetos/inia/inia.gif — Tech Preview")
+      );
+      document.getElementById("pix-qr-thumb").addEventListener("click", () =>
+        openLb("assets/projetos/mhc/pix-qr.png", "QR Code PIX do Madeira Hacker Club", "PIX Madeira Hacker Club — Valor livre")
+      );
+      document.getElementById("btn-zoom-pix").addEventListener("click", () =>
+        openLb("assets/projetos/mhc/pix-qr.png", "QR Code PIX do Madeira Hacker Club", "PIX Madeira Hacker Club — Valor livre")
+      );
+      document.getElementById("lb-close").addEventListener("click", () => lb.close());
+      lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
+
+      /* 8. Live Hackerspace Status (MadeiraHackerSpace/status-bot) */
+      (async () => {
+        const pill = document.getElementById("space-status");
+        const label = document.getElementById("space-status-text");
+        const icon = document.getElementById("space-icon");
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 5000);
+        try {
+          const res = await fetch("https://raw.githubusercontent.com/MadeiraHackerSpace/status-bot/main/status.txt", {
+            cache: "no-store",
+            signal: controller.signal
+          });
+          clearTimeout(timer);
+          if (!res.ok) throw new Error("http");
+          const raw = (await res.text()).trim().toLowerCase();
+          if (raw.includes("aberto")) {
+            pill.classList.remove("is-closed");
+            pill.classList.add("is-open");
+            label.textContent = "Status-Bot · MHC Aberto agora!";
+            icon.innerHTML = '<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.4-2"/>';
+          } else {
+            pill.classList.remove("is-open");
+            pill.classList.add("is-closed");
+            label.textContent = "Status-Bot · Em standby — domingos à tarde";
+            icon.innerHTML = '<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>';
+          }
+        } catch {
+          clearTimeout(timer);
+          pill.classList.remove("is-open");
+          pill.classList.add("is-closed");
+          label.textContent = "Status-Bot · Em standby — domingos à tarde";
+          icon.innerHTML = '<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>';
+        }
+      })();
+    })();
+  </script>
 </body>
-
 </html>

@@ -2,7 +2,7 @@
 
 > // Bem-vindo ao nosso laboratório de bits, bytes, café e gambiarra criativa!
 
-O **Madeira Hacker Club** é um hackerspace comunitário localizado em Porto Velho/RO. É um espaço físico e digital para exploradores, criadores e entusiastas de tecnologia aprenderem, compartilharem conhecimento e desenvolverem projetos em conjunto.
+O **Madeira Hacker Club** é um hackerspace comunitário de Porto Velho/RO, com encontros presenciais agendados aos domingos à tarde, fórum **Discourse** aberto a todos e infraestrutura própria de laboratórios exclusiva para membros associados.
 
 ## 🚀 O que é o MHC?
 
@@ -45,9 +45,9 @@ Depois, acesse `http://localhost:8000`.
 ## 🤝 Como Apoiar
 
 O MHC é mantido 100% por sua comunidade. Você pode ajudar de várias formas:
-- **Financeiramente**: Através dos botões de apoio no site ou via PIX (CNPJ: `48.801.114/0001-67`).
+- **Financeiramente**: Através dos planos de apoio no site ou doação via PIX (QR Code com chave aleatória).
 - **Conhecimento**: Participe dos nossos grupos e eventos.
-- **Presença**: Visite o espaço (membros associados têm acesso 24h).
+- **Presença**: Participe dos nossos encontros presenciais aos domingos à tarde e do Discourse aberto em Porto Velho/RO (o acesso à infraestrutura de laboratórios é exclusivo para membros associados).
 
 ## 💬 Contatos e Links
 

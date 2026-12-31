@@ -1,0 +1,102 @@
+{
+  "schema": "mhc.site/v1",
+  "meta": {
+    "title": "Madeira Hacker Club",
+    "tagline": "Laboratório comunitário de bits, bytes, café e gambiarra criativa em Porto Velho/RO.",
+    "theme": "mhc-underground",
+    "palette": {
+      "accent": "#7CFF00",
+      "secondary": "#007BFF",
+      "bg": "#0A0A0A",
+      "surface": "#10130F",
+      "border": "#2E2E2E",
+      "ink": "#F5F5F5"
+    }
+  },
+  "links": {
+    "github": "https://github.com/MadeiraHackerSpace",
+    "whatsapp": "https://chat.whatsapp.com/4y7xoORc5NWHxGc3082SBB",
+    "source": "https://github.com/MadeiraHackerSpace/pagina-inicial",
+    "eventos": "https://github.com/MadeiraHackerSpace/eventos/issues",
+    "infra": "https://github.com/MadeiraHackerSpace/infra",
+    "status_feed": "https://raw.githubusercontent.com/MadeiraHackerSpace/status-bot/main/status.txt"
+  },
+  "blocks": [
+    {
+      "id": "hero-terminal",
+      "type": "terminal_hero",
+      "commands": [
+        { "cmd": "whoami", "out": "Madeira Hacker Club — Porto Velho/RO." },
+        { "cmd": "cat objetivo", "out": "Criar, aprender, compartilhar conhecimento e colocar ideias em prática." },
+        { "cmd": "cat sobre_nos", "out": "Espaço aberto e comunitário onde a curiosidade é o motor principal. Hackeamos o status quo com software livre, eletrônica, segurança e café." },
+        { "cmd": "check --eventos", "out": "Encontros aos domingos à tarde, aberturas esporádicas e Discourse livres para todos; infraestrutura própria de labs exclusiva para membros associados." }
+      ]
+    },
+    {
+      "id": "eventos",
+      "type": "event_list",
+      "title": "Agenda & Encontros",
+      "items": [
+        {
+          "title": "Talk: LLMs hoje",
+          "meta": "Conversa aberta · Exemplos e demos",
+          "status": "realizado",
+          "url": "https://github.com/MadeiraHackerSpace/eventos/issues"
+        },
+        {
+          "title": "Domingo Hacker / Encontros MHC",
+          "meta": "Consulte a pauta confirmada no GitHub",
+          "status": "confirmado",
+          "url": "https://github.com/MadeiraHackerSpace/eventos/issues/5"
+        },
+        {
+          "title": "Proponha sua oficina ou talk",
+          "meta": "Qualquer pessoa pode conduzir um encontro",
+          "status": "aberto",
+          "url": "https://github.com/MadeiraHackerSpace/eventos/issues/new"
+        }
+      ]
+    },
+    {
+      "id": "projetos",
+      "type": "project_grid",
+      "title": "Projetos Ativos",
+      "items": [
+        {
+          "title": "Inia — A Lenda do Boitatá",
+          "tag": "gamedev",
+          "summary": "Aventura amazônica com mapa isométrico e folclore brasileiro. Game Design Document e tech preview disponíveis.",
+          "url": "paginas/projetos/inia.html"
+        },
+        {
+          "title": "MHC Infra & Labs",
+          "tag": "infra",
+          "summary": "Laboratórios efêmeros sobre Debian + Incus, Headscale, Pocket ID e isolamento físico em RouterOS 7.",
+          "url": "https://github.com/MadeiraHackerSpace/infra"
+        },
+        {
+          "title": "Status Bot & Eventos",
+          "tag": "comunidade",
+          "summary": "Automação aberta para acompanhar o status dos encontros presenciais de domingo e a agenda comunitária.",
+          "url": "https://github.com/MadeiraHackerSpace/status-bot"
+        }
+      ]
+    },
+    {
+      "id": "apoio",
+      "type": "support",
+      "title": "Apoie o Madeira Hacker Club",
+      "description": "O MHC é mantido 100% pela comunidade. Escolha um plano recorrente ou contribua via PIX:",
+      "plans": [
+        { "label": "Plano Estudante", "url": "https://buy.stripe.com/bJeeVd0GraaA2ip8Hw1Nu03" },
+        { "label": "Membro Associado", "url": "https://buy.stripe.com/eVq14ngFp5UkcX31f41Nu02" }
+      ],
+      "pix": {
+        "label": "PIX (valor livre)",
+        "mode": "qr_code",
+        "qr_image": "assets/projetos/mhc/pix-qr.png",
+        "note": "Toda contribuição é revertida em internet, café e infraestrutura para o hackerspace."
+      }
+    }
+  ]
+}
