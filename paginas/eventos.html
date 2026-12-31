@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Calendário de Eventos — Madeira Hacker Club</title>
+  <meta name="description" content="Calendário de encontros presenciais aos domingos à tarde (14h00 às 18h30), talks e oficinas abertas do Madeira Hacker Club em Porto Velho/RO.">
+  <link rel="icon" type="image/svg+xml" href="../assets/projetos/mhc/mhc-symbol.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="../index.html">
+        <svg viewBox="24 20 922 574" fill="#7cff00" aria-hidden="true">
+          <path d="M29 347 367 24l26 45q6 7 12 4 44-20 88-7 45 15 87 42l242 5 34-29q8-7 19-6h16q16 0 28 18 16 24 20 39 3 8-3 18l-44 62-4-37-25 3-25 30-6-26-16 3-45 32-6-29-27 5-26 25-7-24-18 5-41 26-4-20-20 3-34 18-25 6-3-8-66 8v-12q173-48 414-75 10-2 5-15-8-24-18-32-6-3-25 0l-40 38-269 2q-11-1-28-11-38-17-67-13-35 8-68 13L207 285l176-8-132 143q61-17 123-48L70 584l166-253z"/>
+          <path d="M347 403q76-62 130-104 75-13 139 0l21-19 9 23 28 5 24-21 5 27 22 4 24-23 4 28 16 4 35-35-1 34 3 2-32 45q-166-66-300-22-73 23-127 52z"/>
+          <path d="M446 132q22-9 46-6 2 18 21 12l11-4 4 5q-24 31-52 18-20-8-30-25z"/>
+          <circle cx="881" cy="119" r="5"/>
+        </svg>
+        <span class="brand-text"><span>MHC</span> Hackerspace</span>
+      </a>
+      <nav class="nav-links" style="display:flex;">
+        <a href="../index.html">Home</a>
+        <a href="eventos.html" class="active">Eventos</a>
+        <a href="about.html">Sobre</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="donation.html">Apoio</a>
+      </nav>
+      <div class="nav-social">
+        <a class="icon-btn" href="https://github.com/MadeiraHackerSpace/eventos" target="_blank" rel="noopener" title="Repositório de Eventos">GH</a>
+        <a class="icon-btn" href="https://chat.whatsapp.com/4y7xoORc5NWHxGc3082SBB" target="_blank" rel="noopener" title="WhatsApp">WA</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="kicker">Domingos à tarde · 14h00 às 18h30</div>
+      <h1 class="hero-title" style="font-size:clamp(36px,5.2vw,60px);">Calendário de <em>eventos.</em></h1>
+      <p class="hero-copy" style="max-width:660px;">
+        Nossos encontros fixos acontecem aos domingos à tarde em Porto Velho/RO, além de aberturas esporádicas avisadas pelo <span class="mono">status-bot</span>. O calendário é livre e aberto para quem quiser marcar um workshop, oficina, talk ou grupo de estudos.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn btn-lime" href="https://github.com/MadeiraHackerSpace/eventos/issues/new" target="_blank" rel="noopener">Propor encontro / talk ↗</a>
+        <a class="btn" href="https://github.com/MadeiraHackerSpace/eventos/blob/main/CALENDARIO.md" target="_blank" rel="noopener">Ver CALENDARIO.md no GitHub ↗</a>
+      </div>
+    </section>
+
+    <section class="section" style="padding:48px 0;">
+      <div class="sec-head" style="margin-bottom:28px;">
+        <h2 class="sec-title" style="font-size:clamp(26px,3.6vw,38px);">Pautas abertas &amp; confirmadas</h2>
+        <p class="sec-sub">Sincronizado automaticamente com as Issues abertas em <span class="mono">MadeiraHackerSpace/eventos</span>.</p>
+      </div>
+
+      <div class="agenda-stack" id="live-events-list">
+        <div class="agenda-row">
+          <div class="agenda-top">
+            <h3>Domingão de CS — LAN Party do MHC</h3>
+            <span class="tag-pix">CONFIRMADO</span>
+          </div>
+          <p>Encontro comunitário confirmado no repositório de eventos — horário padrão 14h00 às 18h30.</p>
+          <a href="https://github.com/MadeiraHackerSpace/eventos/issues/5" target="_blank" rel="noopener">Ver pauta #5 no GitHub ↗</a>
+        </div>
+        <div class="agenda-row">
+          <div class="agenda-top">
+            <h3>Proposta: Chuhacker</h3>
+            <span class="tag-blue">em triagem</span>
+          </div>
+          <p>Proposta comunitária aberta para discussão de data e organização.</p>
+          <a href="https://github.com/MadeiraHackerSpace/eventos/issues/3" target="_blank" rel="noopener">Participar na issue #3 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding:48px 0;">
+      <div class="sec-head" style="margin-bottom:28px;">
+        <h2 class="sec-title" style="font-size:clamp(26px,3.6vw,38px);">Grade mensal de referência</h2>
+        <p class="sec-sub">O local e a pauta de cada domingo são confirmados até quinta-feira no WhatsApp e em <span class="mono">CALENDARIO.md</span>.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="info-box">
+          <span class="badge">1º domingo</span>
+          <h3 style="margin:0 0 6px;">Domingo Aberto &amp; Boas-Vindas</h3>
+          <p class="muted" style="margin:0;">Recepção de novos participantes, apresentação do clube e projetos livres na bancada.</p>
+        </div>
+        <div class="info-box">
+          <span class="badge">2º domingo</span>
+          <h3 style="margin:0 0 6px;">Hardware &amp; Gambiarra Criativa</h3>
+          <p class="muted" style="margin:0;">Solda, eletrônica, Arduino/ESP32, sensores, consertos e experimentação prática.</p>
+        </div>
+        <div class="info-box">
+          <span class="badge badge-blue">3º domingo</span>
+          <h3 style="margin:0 0 6px;">Software Livre, Dev &amp; InstallFest</h3>
+          <p class="muted" style="margin:0;">GNU/Linux, Git, programação, self-hosting e laboratórios práticos.</p>
+        </div>
+        <div class="info-box">
+          <span class="badge badge-blue">4º domingo</span>
+          <h3 style="margin:0 0 6px;">CryptoParty / LAN Party / Talks</h3>
+          <p class="muted" style="margin:0;">Segurança, privacidade, palestras relâmpago (como LLMs hoje) e encontros especiais.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© Madeira Hacker Club — Hack the Planet, baby.</span>
+      <div class="footer-links">
+        <a href="https://github.com/MadeiraHackerSpace/eventos" target="_blank" rel="noopener">Repositório de eventos</a>
+        <a href="https://github.com/MadeiraHackerSpace/pagina-inicial" target="_blank" rel="noopener">Código-fonte</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      // Atualiza a lista ao vivo via GitHub Issues públicas de MadeiraHackerSpace/eventos (fallback estático acima)
+      fetch("https://api.github.com/repos/MadeiraHackerSpace/eventos/issues?state=open&per_page=10", {
+        headers: { "Accept": "application/vnd.github+json" }
+      })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((issues) => {
+          if (!Array.isArray(issues)) return;
+          const eventIssues = issues.filter((it) => !it.pull_request && (it.labels || []).some((l) => /evento|confirmado|triagem/i.test(l.name)));
+          if (!eventIssues.length) return;
+          const list = document.getElementById("live-events-list");
+          list.innerHTML = "";
+          eventIssues.forEach((it) => {
+            const confirmed = (it.labels || []).some((l) => /confirmado/i.test(l.name));
+            const row = document.createElement("div");
+            row.className = "agenda-row";
+            const top = document.createElement("div");
+            top.className = "agenda-top";
+            const h3 = document.createElement("h3");
+            h3.textContent = it.title;
+            const tag = document.createElement("span");
+            tag.className = confirmed ? "tag-pix" : "tag-blue";
+            tag.textContent = confirmed ? "CONFIRMADO" : "PROPOSTA";
+            top.append(h3, tag);
+
+            const p = document.createElement("p");
+            const firstLine = (it.body || "").split("\n").find((l) => l.trim() && !l.startsWith("#")) || "Consulte detalhes, horário e local na pauta aberta.";
+            p.textContent = firstLine.replace(/[*_`]/g, "").slice(0, 180);
+
+            const a = document.createElement("a");
+            a.href = it.html_url;
+            a.target = "_blank";
+            a.rel = "noopener";
+            a.textContent = `Ver issue #${it.number} no GitHub ↗`;
+
+            row.append(top, p, a);
+            list.appendChild(row);
+          });
+        })
+        .catch(() => {});
+    })();
+  </script>
+</body>
+</html>
